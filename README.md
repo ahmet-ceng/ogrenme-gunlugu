@@ -6,3 +6,4 @@ Bu depo, bilgisayar mühendisliği derslerinde ve bireysel çalışmalarımda ye
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 19.12.2026 | C++ Derin Kopyalama | [cpp/derin-kopyalama.md](cpp/derin-kopyalama.md) |
