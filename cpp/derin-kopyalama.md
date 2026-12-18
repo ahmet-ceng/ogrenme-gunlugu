@@ -27,4 +27,4 @@ public:
 };
 
 ## Kaynak
-(https://learn.microsoft.com/en-us/cpp/cpp/copy-constructors-and-copy-assignment-operators-cpp)
+[Microsoft Learn - Copy constructors and copy assignment operators (C++)](https://learn.microsoft.com/en-us/cpp/cpp/copy-constructors-and-copy-assignment-operators-cpp)
